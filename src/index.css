@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+
+  --color-brand-blue: #1A3B5C;
+  --color-brand-turquoise: #00B4D8;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-white text-slate-800;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+.glass-card {
+  @apply bg-white border border-slate-100 shadow-sm rounded-3xl hover:border-brand-turquoise/30 transition-all duration-300;
+}
+
+.btn-primary {
+  @apply bg-brand-blue text-white px-8 py-4 rounded-2xl font-bold shadow-xl shadow-brand-blue/10 flex items-center justify-center transition-all active:scale-95 hover:opacity-90;
+}
+
+.btn-secondary {
+  @apply bg-brand-turquoise text-white px-5 py-2.5 rounded-xl font-bold shadow-lg shadow-brand-turquoise/30 flex items-center justify-center transition-all active:scale-95 hover:bg-[#0096b4];
+}
+
+.nav-link {
+  @apply text-sm font-semibold text-slate-500 hover:text-brand-blue transition-colors relative pb-1;
+}
+
+.nav-link-active {
+  @apply text-brand-blue border-b-2 border-brand-turquoise;
+}
+
